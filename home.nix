@@ -13,6 +13,7 @@
   home.packages = with pkgs; [
     # 共通
     peco
+    fzf
     pet
     gh
     lazygit
